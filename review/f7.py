@@ -1,0 +1,16 @@
+from h import *
+with sync_playwright() as p:
+    b,pg=start(p)
+    go(pg,'#/admin?tab=automation')
+    pg.locator('main button:has-text("Create Rule")').click();pg.wait_for_timeout(700)
+    pg.fill('[role=dialog] input[placeholder*="Tag finalists"]','Review rule')
+    sels=pg.locator('[role=dialog] select')
+    print([s.evaluate("e=>[...e.options].map(o=>o.text).join('|')") for s in sels.all()])
+    sels.nth(3).select_option(index=2)
+    pg.fill('[role=dialog] input[placeholder="Tag name"]','Reviewed')
+    pg.wait_for_timeout(200);print(pg.evaluate("document.querySelector('[role=dialog]').innerText.split('Summary')[1]"))
+    pg.locator('[role=dialog] .btn.prominent').last.click();pg.wait_for_timeout(700)
+    print('dialog',pg.evaluate("document.querySelectorAll('[role=dialog]').length"),'created',pg.evaluate("document.querySelector('main').innerText.includes('Review rule')"),foc(pg))
+    pg.locator('main button:has-text("Test Run")').first.click();pg.wait_for_timeout(700);shot(pg,'rule-test')
+    print(pg.evaluate("document.querySelector('.toast')?.innerText"))
+    b.close()

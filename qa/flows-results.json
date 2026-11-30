@@ -1,0 +1,425 @@
+[
+ {
+  "id": "F1",
+  "name": "Home feed ranked, Most recent sort, filters",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/F1.png",
+  "secs": 2.5
+ },
+ {
+  "id": "F2",
+  "name": "Composer: text, image, poll, doc, article, event, celebrate, schedule, audience",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/F2.png",
+  "secs": 16.0
+ },
+ {
+  "id": "F3",
+  "name": "Reactions picker and breakdown",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/F3.png",
+  "secs": 3.4
+ },
+ {
+  "id": "F4",
+  "name": "Comments, replies, comment reactions, mention, repost, repost with thoughts, send",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/F4.png",
+  "secs": 8.4
+ },
+ {
+  "id": "F5",
+  "name": "Save, hide, unfollow author, report post",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/F5.png",
+  "secs": 5.6
+ },
+ {
+  "id": "F6",
+  "name": "Hashtags and hashtag follow",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/F6.png",
+  "secs": 1.9
+ },
+ {
+  "id": "P1",
+  "name": "Profile sections and frames",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/P1.png",
+  "secs": 1.1
+ },
+ {
+  "id": "P2",
+  "name": "Profile edit every section; strength meter",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/P2.png",
+  "secs": 5.3
+ },
+ {
+  "id": "P3",
+  "name": "Who viewed your profile 90 / 365 days",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/P3.png",
+  "secs": 2.2
+ },
+ {
+  "id": "P4",
+  "name": "Creator mode tools: follow vs connect, profile analytics, post impressions",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/P4.png",
+  "secs": 1.4
+ },
+ {
+  "id": "N1",
+  "name": "My Network: invitations accept/ignore/withdraw, PYMK, connections sort/search, following",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/N1.png",
+  "secs": 6.0
+ },
+ {
+  "id": "N2",
+  "name": "Connect with note, follow, remove connection, block",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/N2.png",
+  "secs": 6.4
+ },
+ {
+  "id": "M1",
+  "name": "Messaging: inbox, filters, search, send, read receipt, typing, star, archive, group chat",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/M1.png",
+  "secs": 13.3
+ },
+ {
+  "id": "M2",
+  "name": "InMail with credits; message requests",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/M2.png",
+  "secs": 4.1
+ },
+ {
+  "id": "M3",
+  "name": "Message templates, quick replies, AI draft",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/M3.png",
+  "secs": 4.2
+ },
+ {
+  "id": "NT1",
+  "name": "Notifications filters, mark read/unread, settings",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/NT1.png",
+  "secs": 5.1
+ },
+ {
+  "id": "S1",
+  "name": "Global search typeahead, verticals, filters",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/S1.png",
+  "secs": 5.5
+ },
+ {
+  "id": "J1",
+  "name": "Jobs search with filters",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/J1.png",
+  "secs": 5.4
+ },
+ {
+  "id": "J2",
+  "name": "Job detail, match score, save job, job alert",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/J2.png",
+  "secs": 2.9
+ },
+ {
+  "id": "J3",
+  "name": "Easy Apply multi-step with resume and screening questions",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/J3.png",
+  "secs": 4.5
+ },
+ {
+  "id": "J4",
+  "name": "My Jobs tracker: saved, applied, interviewing, archived",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/J4.png",
+  "secs": 3.9
+ },
+ {
+  "id": "J5",
+  "name": "Post a job, screening questions, applicant management, rating",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/J5.png",
+  "secs": 6.8
+ },
+ {
+  "id": "PR1",
+  "name": "Premium plans, trial, comparison, insights",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/PR1.png",
+  "secs": 3.0
+ },
+ {
+  "id": "CO1",
+  "name": "Company page tabs and follow",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/CO1.png",
+  "secs": 3.9
+ },
+ {
+  "id": "CO2",
+  "name": "Page admin: edit, post as page, admins/roles, analytics, followers",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/CO2.png",
+  "secs": 4.0
+ },
+ {
+  "id": "G1",
+  "name": "Groups: discover, join/request, posts, rules, admin approval queue",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/G1.png",
+  "secs": 4.6
+ },
+ {
+  "id": "E1",
+  "name": "Events: create online/in person, RSVP, attendees, invite",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/E1.png",
+  "secs": 4.7
+ },
+ {
+  "id": "NL1",
+  "name": "Newsletters + articles: create, write edition, subscribe",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/NL1.png",
+  "secs": 4.4
+ },
+ {
+  "id": "L1",
+  "name": "Learning: catalogue, player, progress, certificate, paths, add to profile",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/L1.png",
+  "secs": 6.7
+ },
+ {
+  "id": "AN1",
+  "name": "Creator analytics: impressions, engagement, followers, demographics, top posts",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/AN1.png",
+  "secs": 2.8
+ },
+ {
+  "id": "R1",
+  "name": "Recruiter projects, custom stages, kanban, drawer, notes, tags",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/R1.png",
+  "secs": 5.2
+ },
+ {
+  "id": "R2",
+  "name": "Recruiter search: boolean, filters, spotlights, saved searches, alerts",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/R2.png",
+  "secs": 3.1
+ },
+ {
+  "id": "R3",
+  "name": "Hiring Assistant: brief to shortlist, qualification summaries, outreach drafts",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/R3.png",
+  "secs": 8.7
+ },
+ {
+  "id": "R4",
+  "name": "InMail outreach sequences, templates, response tracking, reports",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/R4.png",
+  "secs": 4.2
+ },
+ {
+  "id": "SN1",
+  "name": "Sales Navigator lead/account search, lists, saved searches",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/SN1.png",
+  "secs": 5.8
+ },
+ {
+  "id": "SN2",
+  "name": "Lead/account pages: buyer intent, relationship map, notes, alerts, TeamLink",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/SN2.png",
+  "secs": 2.9
+ },
+ {
+  "id": "SN3",
+  "name": "Smart Links, CRM sync status, Message Assist",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/SN3.png",
+  "secs": 6.3
+ },
+ {
+  "id": "AD1",
+  "name": "Campaign Manager: groups, campaigns, objective, audience, budget, formats, status, reporting",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/AD1.png",
+  "secs": 6.4
+ },
+ {
+  "id": "AD2",
+  "name": "Lead gen forms with field mapping",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/AD2.png",
+  "secs": 3.3
+ },
+ {
+  "id": "ST1",
+  "name": "Settings: account, security, visibility, privacy, ads data, notifications",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/ST1.png",
+  "secs": 5.0
+ },
+ {
+  "id": "ADM1",
+  "name": "Admin centre: members, roles, seats, audit log, data export",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/ADM1.png",
+  "secs": 4.2
+ },
+ {
+  "id": "ADM2",
+  "name": "Automation rules with run history",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/ADM2.png",
+  "secs": 3.6
+ },
+ {
+  "id": "X1",
+  "name": "Send a post to a connection via message",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/X1.png",
+  "secs": 3.3
+ },
+ {
+  "id": "X2",
+  "name": "Apply to a job, then see it in My Jobs and as a notification",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/X2.png",
+  "secs": 4.0
+ },
+ {
+  "id": "X3",
+  "name": "Complete a course, certificate shows on profile",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/X3.png",
+  "secs": 5.2
+ },
+ {
+  "id": "X4",
+  "name": "Post as a Company Page, appears on company Posts tab",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/X4.png",
+  "secs": 3.6
+ },
+ {
+  "id": "X5",
+  "name": "Move recruiter candidate stage, automation run in Admin > Automation and audit log",
+  "status": "pass",
+  "error": "",
+  "console": [],
+  "shot": "qa/shots/X5.png",
+  "secs": 3.0
+ }
+]

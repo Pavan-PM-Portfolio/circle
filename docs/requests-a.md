@@ -1,0 +1,8 @@
+# Requests from Engineer A
+
+1. check.py bug: `URL` uses `ROOT` before `ROOT` is defined (NameError). Swap the two lines. I ran a patched copy in /tmp meanwhile.
+2. Shell search: the magnifier icon overlaps the "Search" placeholder at every width. Cause: `.search .ic` matches both the wrapper span and the inner svg (both have class `ic`), so the svg is offset again. Fix: `.search > .ic` or rename the wrapper class.
+3. `C.ui.stat` delta text hard-codes "vs prior 28 days". Please accept a label, e.g. `C.ui.stat(lbl, val, delta, good, 'vs prior 90 days')`. I render my own stat on /me/profile-views for now.
+4. `C.ui.lineChart`: the last x-axis label gets clipped at the right edge (for example "30 Nov"). Add right padding or use `text-anchor="end"` for the last label.
+5. B: `C.openChat(ids, opts)` - please honour `opts.prefill` (text to put in the composer). Post "Send" and "Send Profile in a Message" pass it. If B adds `C.shareToChat(ids, text)` (sends without navigating), A uses that first.
+6. Data shapes A adds (via seedExtra plus lazy `ensure()` for older stores): `recommendations` {from,to,relation,text,hidden}, `endorsements` {from,to,skill}, `blocks` {user}, `reports` {kind,ref,reason}, `recRequests`, `saved` {post,kind:'post'}, `hiddenPosts` {post}, follows to `'#tag'` for hashtags, follows to `'me'` (followers), extra `profileViews` with `anon`/`anonCompany`, posts with `scheduledAt`, `quoteOf`, `repostOf` (kind 'repost'), `group`, `event`, `editedAt`; `C.db.meta.a` holds {mutedTypes, unfollowed, cLikes, dismissed, draft}. `user.coverColor`, `user.otw` {titles, locations, workplaces, types, start, visibility}, `user.hiringJob`.

@@ -1,0 +1,12 @@
+shots/
+review/shots/
+review/flow/
+qa/shots/
+qa/node_modules/
+dist/a.html
+dist/b.html
+dist/c.html
+dist/d.html
+dist/lead.html
+__pycache__/
+.DS_Store

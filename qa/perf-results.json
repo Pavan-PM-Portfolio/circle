@@ -1,0 +1,275 @@
+{
+ "dist_bytes": 893116,
+ "runs": {
+  "#/feed": [
+   {
+    "cold": true,
+    "coreStart": 48.7,
+    "bootCall": 104.5,
+    "populated": 161.3,
+    "bootToMain": 56.8,
+    "fcp": 236,
+    "dcl": 194,
+    "cls": 0,
+    "shifts": [],
+    "store": 0,
+    "run": "cold"
+   },
+   {
+    "cold": null,
+    "coreStart": 48.6,
+    "bootCall": 101.6,
+    "populated": 141.3,
+    "bootToMain": 39.7,
+    "fcp": 196,
+    "dcl": 157,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 37.8,
+    "bootCall": 81.1,
+    "populated": 114.6,
+    "bootToMain": 33.5,
+    "fcp": 188,
+    "dcl": 145,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 60.3,
+    "bootCall": 124.1,
+    "populated": 187.4,
+    "bootToMain": 63.3,
+    "fcp": 260,
+    "dcl": 214,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   }
+  ],
+  "#/in/me": [
+   {
+    "cold": true,
+    "coreStart": 32.2,
+    "bootCall": 85.5,
+    "populated": 121.9,
+    "bootToMain": 36.4,
+    "fcp": 188,
+    "dcl": 146,
+    "cls": 0,
+    "shifts": [],
+    "store": 0,
+    "run": "cold"
+   },
+   {
+    "cold": null,
+    "coreStart": 47.6,
+    "bootCall": 93,
+    "populated": 149.6,
+    "bootToMain": 56.6,
+    "fcp": 208,
+    "dcl": 179,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 59.3,
+    "bootCall": 113.2,
+    "populated": 198.9,
+    "bootToMain": 85.7,
+    "fcp": 336,
+    "dcl": 273,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 72.6,
+    "bootCall": 124.2,
+    "populated": 180.3,
+    "bootToMain": 56.1,
+    "fcp": 256,
+    "dcl": 207,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   }
+  ],
+  "#/jobs/search": [
+   {
+    "cold": true,
+    "coreStart": 35,
+    "bootCall": 77.6,
+    "populated": 136.5,
+    "bootToMain": 58.9,
+    "fcp": 180,
+    "dcl": 143,
+    "cls": 0,
+    "shifts": [],
+    "store": 0,
+    "run": "cold"
+   },
+   {
+    "cold": null,
+    "coreStart": 52.4,
+    "bootCall": 97.8,
+    "populated": 139.5,
+    "bootToMain": 41.7,
+    "fcp": 208,
+    "dcl": 165,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 44.8,
+    "bootCall": 91.8,
+    "populated": 132.1,
+    "bootToMain": 40.3,
+    "fcp": 192,
+    "dcl": 151,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 42.7,
+    "bootCall": 92.5,
+    "populated": 151.7,
+    "bootToMain": 59.2,
+    "fcp": 232,
+    "dcl": 178,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   }
+  ],
+  "#/recruiter/project/rp1": [
+   {
+    "cold": true,
+    "coreStart": 52.8,
+    "bootCall": 102.8,
+    "populated": 143.8,
+    "bootToMain": 41,
+    "fcp": 192,
+    "dcl": 164,
+    "cls": 0,
+    "shifts": [],
+    "store": 0,
+    "run": "cold"
+   },
+   {
+    "cold": null,
+    "coreStart": 38.8,
+    "bootCall": 88.1,
+    "populated": 151.1,
+    "bootToMain": 63,
+    "fcp": 240,
+    "dcl": 205,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 44.5,
+    "bootCall": 102.7,
+    "populated": 159.8,
+    "bootToMain": 57.1,
+    "fcp": 220,
+    "dcl": 185,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 98,
+    "bootCall": 139.1,
+    "populated": 177.5,
+    "bootToMain": 38.4,
+    "fcp": 264,
+    "dcl": 211,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   }
+  ],
+  "#/ads": [
+   {
+    "cold": true,
+    "coreStart": 40.1,
+    "bootCall": 103.6,
+    "populated": 146.1,
+    "bootToMain": 42.5,
+    "fcp": 216,
+    "dcl": 169,
+    "cls": 0,
+    "shifts": [],
+    "store": 0,
+    "run": "cold"
+   },
+   {
+    "cold": null,
+    "coreStart": 34,
+    "bootCall": 74.4,
+    "populated": 144.7,
+    "bootToMain": 70.3,
+    "fcp": 208,
+    "dcl": 167,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 36.5,
+    "bootCall": 76.1,
+    "populated": 131.1,
+    "bootToMain": 55,
+    "fcp": 208,
+    "dcl": 156,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   },
+   {
+    "cold": null,
+    "coreStart": 37.6,
+    "bootCall": 119.7,
+    "populated": 243.5,
+    "bootToMain": 123.8,
+    "fcp": 312,
+    "dcl": 269,
+    "cls": 0,
+    "shifts": [],
+    "store": 309142,
+    "run": "warm"
+   }
+  ]
+ }
+}

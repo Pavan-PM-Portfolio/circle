@@ -1,0 +1,2601 @@
+{
+"light #/feed?sort=recent": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Sort by: Recent",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"NP\"",
+"1.72 SPAN.av \"AK\""
+]
+},
+"light #/feed?filter=companies": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Sort by: Top",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.84 SPAN.av sq \"VL\""
+]
+},
+"light #/feed?compose=1": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Sort by: Top",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"2.84 SPAN.av \"AR\"",
+"2.06 SPAN.av \"NP\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.84 SPAN.av hiring \"IF\""
+]
+},
+"light #/post/p0": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"IF\""
+]
+},
+"light #/post/p4": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"2.22 SPAN.av \"MF\"",
+"2.22 SPAN.av \"RK\"",
+"2.22 SPAN.av \"AS\""
+]
+},
+"light #/post/p_feat": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"1.72 SPAN.av \"ZS\"",
+"3.41 SPAN.av \"DK\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"light #/hashtag/ai": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.57 SPAN.av hiring \"VS\"",
+"1.00 SPAN.premium-mark \"in\"",
+"2.84 SPAN.av \"SP\"",
+"2.06 SPAN.av \"PG\"",
+"4.15 SPAN.badge \"Following\""
+]
+},
+"light #/hashtag/productmanagement?sort=recent": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"2.06 SPAN.av \"NP\"",
+"2.84 SPAN.av hiring \"IF\"",
+"1.00 SPAN.premium-mark \"in\""
+]
+},
+"light #/hashtag/nothinghere": {
+"lowc": [
+"4.15 SPAN.badge \"Following\""
+]
+},
+"light #/in/me": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"4.15 SPAN.badge \"Creator\"",
+"3.65 SPAN.av sq \"NL\"",
+"2.84 SPAN.av sq \"VL\"",
+"3.08 SPAN.av \"KN\"",
+"1.72 SPAN.av \"AK\""
+]
+},
+"light #/in/u3": {
+"lowc": [
+"1.72 SPAN.av \"AB\"",
+"4.15 SPAN.badge \"Creator\"",
+"3.52 SPAN.av \"DB\"",
+"1.72 SPAN.av \"AK\"",
+"3.08 SPAN.av sq \"BL\"",
+"2.57 SPAN.av sq \"NT\""
+]
+},
+"light #/in/u30": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"2.06 SPAN.av sq \"SF\"",
+"3.52 SPAN.av sq \"AU\"",
+"3.08 SPAN.av \"HB\"",
+"2.06 SPAN.av \"NP\"",
+"2.57 SPAN.av hiring \"VS\""
+]
+},
+"light #/in/u40": {
+"lowc": [
+"2.22 SPAN.av \"MF\"",
+"3.52 SPAN.av sq \"MS\"",
+"3.41 SPAN.av sq \"BP\"",
+"3.52 SPAN.av \"FS\"",
+"3.65 SPAN.av \"KJ\"",
+"2.84 SPAN.av \"AR\""
+]
+},
+"light #/in/u5?tab=activity": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"4.40 SPAN.badge green \"Open to work\"",
+"2.22 SPAN.av \"AS\"",
+"1.72 SPAN.av \"GV\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av \"IF\""
+]
+},
+"light #/in/me?skills=all&rec=given": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"4.15 SPAN.badge \"Creator\"",
+"3.65 SPAN.av sq \"NL\"",
+"2.84 SPAN.av sq \"VL\"",
+"3.08 SPAN.av \"KN\"",
+"1.72 SPAN.av \"AK\""
+]
+},
+"light #/in/me/activity": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"light #/in/u0/activity?type=comments": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"IF\""
+]
+},
+"light #/in/me/activity?type=reactions": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"light #/me/profile-views": {
+"case": [
+"Your company"
+],
+"lowc": [
+"4.40 DIV.delta up \"155% vs prior 90 days\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"light #/me/profile-views?range=7": {
+"case": [
+"Your company"
+],
+"lowc": [
+"4.40 DIV.delta up \"27% vs prior 7 days\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"light #/me/profile-views?range=365": {
+"case": [
+"Your company"
+],
+"lowc": [
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\"",
+"2.84 SPAN.av \"SP\""
+]
+},
+"light #/me/profile-views?tab=search": {
+"lowc": [
+"4.40 DIV.delta up \"12% vs prior 90 days\""
+]
+},
+"light #/me/profile-views?f=recruiters": {
+"case": [
+"Your company"
+],
+"lowc": [
+"4.40 DIV.delta up \"155% vs prior 90 days\"",
+"2.57 SPAN.av hiring \"IT\""
+]
+},
+"light #/mynetwork": {
+"lowc": [
+"2.06 SPAN.av \"YC\"",
+"2.57 SPAN.av \"NJ\"",
+"3.65 SPAN.av \"PM\"",
+"3.41 SPAN.av \"DK\"",
+"2.57 SPAN.av hiring \"IT\"",
+"3.65 SPAN.av \"OK\""
+]
+},
+"light #/mynetwork/invitations": {
+"lowc": [
+"2.06 SPAN.av \"YC\"",
+"1.72 SPAN.av hiring \"ZS\""
+]
+},
+"light #/mynetwork/connections": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"light #/mynetwork/following": {
+"lowc": [
+"4.15 SPAN.count \"14\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\"",
+"2.57 SPAN.av \"NJ\"",
+"2.22 SPAN.av \"SA\"",
+"2.06 SPAN.av \"TS\""
+]
+},
+"light #/mynetwork/following?tab=followers": {
+"lowc": [
+"4.15 SPAN.count \"12\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\"",
+"2.84 SPAN.av \"SP\""
+]
+},
+"light #/notifications": {
+"lowc": [
+"2.22 SPAN.av \"AS\"",
+"2.57 SPAN.av sq \"KP\"",
+"1.72 SPAN.av \"AK\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"IF\"",
+"2.84 SPAN.av \"AR\""
+]
+},
+"light #/notifications?filter=jobs": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"light #/notifications?filter=posts": {
+"lowc": [
+"2.06 SPAN.av \"PG\""
+]
+},
+"light #/messaging": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"light #/messaging/cv0": {
+"case": [
+"Sounds good",
+"Talk soon"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"light #/messaging/cvg": {
+"case": [
+"Sounds good",
+"Talk soon"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"light #/messaging/cv3": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"light #/messaging/cvr1": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"light #/messaging?view=requests": {
+"lowc": [
+"1.72 SPAN.av \"DP\"",
+"2.57 SPAN.av \"IT\""
+]
+},
+"light #/messaging/nope": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"light #/search?q=product": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.00 SPAN.premium-mark \"in\"",
+"1.72 SPAN.av \"AB\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.22 SPAN.av sq \"DE\""
+]
+},
+"light #/search?q=product&type=people": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.00 SPAN.premium-mark \"in\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.22 SPAN.av \"RK\""
+]
+},
+"light #/search?q=product&type=people&deg=1": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.00 SPAN.premium-mark \"in\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.22 SPAN.av \"RK\""
+]
+},
+"light #/search?q=product&type=posts": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.00 SPAN.premium-mark \"in\"",
+"1.72 SPAN.av \"AB\"",
+"2.06 SPAN.av \"NP\"",
+"2.84 SPAN.av hiring \"IF\"",
+"2.57 SPAN.av otw \"LD\""
+]
+},
+"light #/search?q=product&type=jobs": {
+"lowc": [
+"1.72 SPAN.av sq \"PA\"",
+"4.40 SPAN.bm-ok \"Applied 4d ago\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.06 SPAN.av sq \"SF\"",
+"2.22 SPAN.av sq \"LH\"",
+"2.84 SPAN.av sq \"VL\""
+]
+},
+"light #/jobs": {
+"lowc": [
+"4.15 SPAN.muted \"\u00b7 Bengaluru\"",
+"4.15 SPAN.muted \"\u00b7 Remote\"",
+"4.15 SPAN.muted \"\u00b7 Mumbai\"",
+"2.84 SPAN.av sq \"VL\"",
+"4.40 SPAN.bm-mp hi \"78% match\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"light #/jobs/search": {
+"lowc": [
+"2.84 SPAN.av sq \"VL\"",
+"4.40 SPAN.bm-mp hi \"78% match\"",
+"2.22 SPAN.av sq \"LH\"",
+"4.40 SPAN.bm-mp hi \"77% match\"",
+"2.06 SPAN.av sq \"SF\"",
+"4.40 SPAN.bm-mp hi \"75% match\""
+]
+},
+"light #/jobs/search?keywords=Product%20Manager&location=Bengaluru%2C%20Karnataka": {
+"lowc": [
+"2.84 SPAN.av sq \"VL\"",
+"4.40 SPAN.bm-mp hi \"78% match\"",
+"4.40 SPAN.bm-mp hi \"75% match\"",
+"4.15 SPAN.badge \"On-site\"",
+"4.15 SPAN.badge \"Full-time\"",
+"4.15 SPAN.badge \"Mid-Senior level\""
+]
+},
+"light #/jobs/search?wp=Remote&easy=1": {
+"lowc": [
+"1.72 SPAN.av sq \"PA\"",
+"2.84 SPAN.av sq \"VL\"",
+"2.06 SPAN.av sq \"SF\"",
+"2.22 SPAN.av sq \"LH\"",
+"4.15 SPAN.bm-mp lo \"48% match\"",
+"4.15 SPAN.bm-mp lo \"44% match\""
+]
+},
+"light #/jobs/view/j0": {
+"lowc": [
+"3.65 SPAN.av sq \"NL\"",
+"4.15 SPAN.badge \"Hybrid\"",
+"4.15 SPAN.badge \"Full-time\"",
+"4.15 SPAN.badge \"Mid-Senior level\"",
+"4.40 SPAN.badge green num \"\u20b918L-26L/yr\"",
+"4.04 SPAN.badge green \"Roadmapping\""
+]
+},
+"light #/jobs/view/jp1": {
+"lowc": [
+"3.65 SPAN.av sq \"NL\"",
+"4.15 SPAN.badge \"Hybrid\"",
+"4.15 SPAN.badge \"Full-time\"",
+"4.15 SPAN.badge \"Mid-Senior level\"",
+"4.40 SPAN.badge green num \"\u20b930L-45L/yr\"",
+"2.84 SPAN.av \"AR\""
+]
+},
+"light #/jobs/post?step=3": {
+"case": [
+"Years of experience",
+"Work authorisation",
+"Onsite work",
+"Notice period",
+"Custom question"
+]
+},
+"light #/jobs/manage/jp1": {
+"lowc": [
+"4.40 SPAN.badge green \"Open\"",
+"4.15 SPAN.bm-mp lo \"28% skills match\"",
+"4.40 SPAN.badge green \"Meets 2 of 2 required\"",
+"4.15 BUTTON.bm-rate-b maybe \"Maybe\"",
+"4.15 BUTTON.bm-rate-b not \"Not a Fit\"",
+"4.15 BUTTON.bm-rate-b good \"Good Fit\""
+]
+},
+"light #/jobs/manage/jp1?rating=good": {
+"lowc": [
+"4.40 SPAN.badge green \"Open\"",
+"4.15 SPAN.bm-mp lo \"28% skills match\"",
+"4.40 SPAN.badge green \"Meets 2 of 2 required\"",
+"4.15 BUTTON.bm-rate-b maybe \"Maybe\"",
+"4.15 BUTTON.bm-rate-b not \"Not a Fit\"",
+"4.15 SPAN.bm-mp lo \"36% skills match\""
+]
+},
+"light #/premium": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Yearly, save 25%"
+],
+"lowc": [
+"1.12 SPAN.premium-mark \"in\"",
+"4.40 DIV.delta up \"+18% vs prior 28 days\"",
+"4.40 DIV.delta up \"+9% vs prior 28 days\"",
+"2.84 SPAN.av sq \"VL\"",
+"4.40 SPAN.bm-mp hi \"78% match\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"light #/premium?bill=m": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Yearly, save 25%"
+],
+"lowc": [
+"1.12 SPAN.premium-mark \"in\"",
+"4.40 DIV.delta up \"+18% vs prior 28 days\"",
+"4.40 DIV.delta up \"+9% vs prior 28 days\"",
+"2.84 SPAN.av sq \"VL\"",
+"4.40 SPAN.bm-mp hi \"78% match\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"light #/company/northwind": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"light #/company/northwind?tab=about": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"4.15 SPAN.badge \"Primary\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\""
+]
+},
+"light #/company/northwind?tab=posts": {
+"case": [
+"Start a post as Northwind Labs",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"light #/company/northwind?tab=jobs": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"light #/company/northwind?tab=people": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av \"IF\"",
+"2.22 SPAN.av \"MF\"",
+"3.08 SPAN.av \"KN\""
+]
+},
+"light #/company/northwind?tab=people&q=zzz": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"light #/company/northwind?tab=life": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"light #/company/northwind?tab=insights": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"1.12 SPAN.premium-mark \"in\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\""
+]
+},
+"light #/company/kestrel": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"KN\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"light #/company/peak?tab=jobs": {
+"lowc": [
+"1.72 SPAN.av sq \"PA\"",
+"2.06 SPAN.av \"NP\"",
+"3.08 SPAN.av \"JM\"",
+"2.84 SPAN.av sq \"VL\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"light #/company/northwind/admin": {
+"lowc": [
+"3.33 SPAN.sr \"#5E5CE6\"",
+"1.74 SPAN.sr \"#3634A3\""
+]
+},
+"light #/company/northwind/admin?tab=admins": {
+"lowc": [
+"2.84 SPAN.av \"AR\""
+]
+},
+"light #/company/northwind/admin?tab=analytics": {
+"lowc": [
+"4.40 DIV.delta up \"+12.7% vs prior 28 days\"",
+"4.40 DIV.delta up \"+16.5% vs prior 28 days\"",
+"4.40 DIV.delta up \"+6.2% vs prior 28 days\""
+]
+},
+"light #/company/northwind/admin?tab=analytics&a=followers": {
+"lowc": [
+"4.40 DIV.delta up \"+13.9% vs prior 28 days\""
+]
+},
+"light #/company/northwind/admin?tab=analytics&a=updates": {
+"lowc": [
+"4.40 DIV.delta up \"+20.4% vs prior 28 days\"",
+"4.40 DIV.delta up \"+8.4% vs prior 28 days\"",
+"4.40 DIV.delta up \"+0.6% vs prior 28 days\""
+]
+},
+"light #/company/northwind/admin?tab=followers": {
+"lowc": [
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"KB\"",
+"2.84 SPAN.av \"IF\"",
+"3.41 SPAN.av \"NT\"",
+"1.72 SPAN.av \"DP\"",
+"2.22 SPAN.av \"KT\""
+]
+},
+"light #/pages": {
+"lowc": [
+"2.84 SPAN.av sq \"VL\""
+]
+},
+"light #/groups": {
+"lowc": [
+"4.15 SPAN.badge \"Public\"",
+"4.15 SPAN.badge \"Private\"",
+"2.22 SPAN.av sq \"DE\""
+]
+},
+"light #/groups?tab=discover": {
+"lowc": [
+"2.84 SPAN.av sq \"WI\"",
+"4.15 SPAN.badge \"Public\"",
+"2.57 SPAN.av sq \"FB\"",
+"4.15 SPAN.badge \"Private\"",
+"2.06 SPAN.av sq \"SF\""
+]
+},
+"light #/groups/g1": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Start a post in this group"
+],
+"lowc": [
+"4.15 SPAN.badge \"Public\"",
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"SP\"",
+"3.08 SPAN.av \"HB\"",
+"1.00 SPAN.premium-mark \"in\"",
+"2.57 SPAN.av \"MA\""
+]
+},
+"light #/groups/g1?tab=about": {
+"lowc": [
+"4.15 SPAN.badge \"Public\"",
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"SP\"",
+"3.08 SPAN.av \"HB\""
+]
+},
+"light #/groups/g1?tab=members": {
+"lowc": [
+"4.15 SPAN.badge \"Public\"",
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"SP\"",
+"3.08 SPAN.av \"HB\"",
+"2.22 SPAN.av \"RK\"",
+"2.57 SPAN.av \"MA\""
+]
+},
+"light #/groups/g2?tab=manage": {
+"lowc": [
+"4.15 SPAN.badge \"Private\"",
+"2.06 SPAN.av \"MM\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av \"NJ\"",
+"2.57 SPAN.av \"MA\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"light #/groups/g2?tab=manage&v=posts": {
+"lowc": [
+"4.15 SPAN.badge \"Private\"",
+"2.06 SPAN.av \"MM\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av \"NJ\""
+]
+},
+"light #/groups/g2?tab=manage&v=settings": {
+"lowc": [
+"4.15 SPAN.badge \"Private\"",
+"2.06 SPAN.av \"MM\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av \"NJ\""
+]
+},
+"light #/groups/g4": {
+"lowc": [
+"2.57 SPAN.av sq \"FB\"",
+"4.15 SPAN.badge \"Private\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"light #/events": {
+"lowc": [
+"3.41 SPAN.av \"KB\"",
+"2.84 SPAN.av \"IF\"",
+"3.08 SPAN.av \"RS\"",
+"1.72 SPAN.av \"AK\"",
+"3.65 SPAN.av \"OK\"",
+"3.41 SPAN.av \"DK\""
+]
+},
+"light #/events?tab=mine": {
+"lowc": [
+"3.41 SPAN.av \"KB\"",
+"2.84 SPAN.av \"IF\"",
+"3.08 SPAN.av \"RS\"",
+"1.72 SPAN.av \"DP\"",
+"2.57 SPAN.av \"VS\"",
+"3.52 SPAN.av \"FS\""
+]
+},
+"light #/events?tab=past": {
+"lowc": [
+"3.52 SPAN.av \"TR\"",
+"2.06 SPAN.av \"MM\"",
+"3.41 SPAN.av \"RB\"",
+"2.57 SPAN.av \"NJ\"",
+"3.65 SPAN.av \"DR\""
+]
+},
+"light #/events/e1": {
+"lowc": [
+"4.15 SPAN.badge \"In person\"",
+"2.57 SPAN.av \"MA\""
+]
+},
+"light #/events/e2": {
+"lowc": [
+"2.57 SPAN.av \"NJ\"",
+"1.72 SPAN.av \"AB\""
+]
+},
+"light #/events/e1?tab=attendees": {
+"lowc": [
+"4.15 SPAN.badge \"In person\"",
+"1.72 SPAN.av \"DP\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.06 SPAN.av \"PG\"",
+"2.57 SPAN.av otw \"LD\""
+]
+},
+"light #/events/e7": {
+"lowc": [
+"4.15 SPAN.badge \"Ended\""
+]
+},
+"light #/newsletters?tab=discover": {
+"lowc": [
+"2.57 SPAN.av sq \"TP\"",
+"2.84 SPAN.av sq \"LA\""
+]
+},
+"light #/newsletter/nl2": {
+"lowc": [
+"3.65 SPAN.av sq \"NL\""
+]
+},
+"light #/analytics": {
+"lowc": [
+"4.40 DIV.delta up \"+30.5% vs prior 28 days\"",
+"4.40 DIV.delta up \"+26.2% vs prior 28 days\"",
+"4.40 DIV.delta up \"+43.9% vs prior 28 days\"",
+"4.40 DIV.delta up \"+10.3% vs prior 28 days\""
+]
+},
+"light #/analytics?view=audience": {
+"lowc": [
+"4.40 DIV.delta up \"+48% vs prior 28 days\"",
+"4.40 DIV.delta up \"+12.5% vs prior 28 days\""
+]
+},
+"light #/analytics?view=profile": {
+"lowc": [
+"4.40 DIV.delta up \"+35.4% vs prior 28 days\"",
+"4.40 DIV.delta up \"+11.6% vs prior 28 days\"",
+"4.40 DIV.delta up \"+9.1% vs prior 28 days\""
+]
+},
+"light #/recruiter": {
+"lowc": [
+"3.08 SPAN.av \"JM\"",
+"4.40 SPAN.badge dp-pill green \"Accepted\"",
+"3.65 SPAN.av \"DR\"",
+"1.72 SPAN.av \"AB\"",
+"3.08 SPAN.av \"AP\""
+]
+},
+"light #/recruiter/project/rp1": {
+"lowc": [
+"1.72 SPAN.av \"AB\"",
+"3.65 SPAN.av \"DR\"",
+"3.52 SPAN.av \"DB\"",
+"2.06 SPAN.av \"YC\"",
+"3.65 SPAN.av \"OK\"",
+"4.15 SPAN.badge \"Silver Medallist\""
+]
+},
+"light #/recruiter/project/rp1?view=list": {
+"lowc": [
+"3.65 SPAN.av \"VK\"",
+"3.08 SPAN.av \"HB\"",
+"1.72 SPAN.av \"AB\"",
+"2.06 SPAN.av \"MM\"",
+"1.72 SPAN.av \"GV\"",
+"3.41 SPAN.av \"VI\""
+]
+},
+"light #/recruiter/project/rp2": {
+"lowc": [
+"3.41 SPAN.av \"NT\"",
+"4.15 SPAN.badge \"Notice 90 Days\"",
+"3.08 SPAN.av \"HB\"",
+"2.84 SPAN.av \"IF\"",
+"3.52 SPAN.av \"FS\"",
+"3.52 SPAN.av \"TR\""
+]
+},
+"light #/recruiter/project/rp3": {
+"lowc": [
+"3.08 SPAN.av \"JM\"",
+"2.06 SPAN.av \"PG\"",
+"3.41 SPAN.av \"NT\"",
+"4.15 SPAN.badge \"Ex-Founder\"",
+"4.15 SPAN.badge \"Notice 90 Days\"",
+"3.41 SPAN.av \"RB\""
+]
+},
+"light #/recruiter/search": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"4.15 SPAN.badge  \"Machine Learning\"",
+"4.15 SPAN.badge  \"Python\"",
+"4.15 SPAN.badge  \"Design Systems\"",
+"4.15 SPAN.badge  \"Data Analysis\"",
+"4.15 SPAN.badge  \"Roadmapping\""
+]
+},
+"light #/recruiter/search?q=%22product%20manager%22%20OR%20Figma&loc=Bengaluru": {
+"lowc": [
+"4.40 SPAN.badge green \"Open to Work\"",
+"4.15 SPAN.badge  \"B2B Sales\"",
+"4.15 SPAN.badge  \"A/B Testing\"",
+"4.15 SPAN.badge  \"Stakeholder Management\"",
+"4.15 SPAN.badge  \"Agile\"",
+"4.15 SPAN.badge  \"Figma\""
+]
+},
+"light #/recruiter/search?project=rp1&spot=otw": {
+"prom": 6,
+"lowc": [
+"4.40 SPAN.badge green \"Open to Work\"",
+"4.15 SPAN.badge  \"B2B Sales\"",
+"4.15 SPAN.badge  \"A/B Testing\"",
+"4.15 SPAN.badge  \"Stakeholder Management\"",
+"4.15 SPAN.badge  \"Agile\"",
+"4.15 SPAN.badge  \"Figma\""
+]
+},
+"light #/recruiter/inbox": {
+"lowc": [
+"4.15 SPAN.count \"21\"",
+"4.40 SPAN.badge dp-pill green \"Active\""
+]
+},
+"light #/recruiter/inbox?tab=templates": {
+"lowc": [
+"4.15 SPAN.count \"21\""
+]
+},
+"light #/recruiter/inbox?tab=sent": {
+"lowc": [
+"3.41 SPAN.av \"NT\"",
+"4.15 SPAN.badge dp-pill  \"Awaiting Reply\"",
+"3.08 SPAN.av \"JM\"",
+"4.40 SPAN.badge dp-pill green \"Accepted\"",
+"3.65 SPAN.av \"DR\"",
+"1.72 SPAN.av \"AB\""
+]
+},
+"light #/sales": {
+"lowc": [
+"2.57 SPAN.av \"MA\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\"",
+"3.65 SPAN.av sq \"NL\"",
+"4.40 SPAN.badge green \"High\"",
+"1.72 SPAN.av sq \"PA\""
+]
+},
+"light #/sales?f=accounts": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\"",
+"3.65 SPAN.av sq \"NL\"",
+"4.40 SPAN.badge green \"High\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.06 SPAN.av sq \"SF\""
+]
+},
+"light #/sales/search?type=leads": {
+"prom": 18,
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"4.15 SPAN.badge \"Posted recently\"",
+"4.40 SPAN.badge green \"Saved\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\""
+]
+},
+"light #/sales/search?type=leads&sen=Director,CXO&teamlink=1": {
+"prom": 3,
+"lowc": [
+"1.72 SPAN.av \"ZS\"",
+"2.84 SPAN.av \"IG\"",
+"2.06 SPAN.av \"MM\"",
+"4.15 SPAN.badge \"Posted recently\""
+]
+},
+"light #/sales/search?type=accounts": {
+"prom": 6,
+"lowc": [
+"4.40 SPAN.badge green \"High 91\"",
+"2.57 SPAN.av sq \"KP\"",
+"4.40 SPAN.badge green \"Saved\"",
+"2.22 SPAN.av sq \"LH\"",
+"4.15 SPAN.badge  \"Low 23\"",
+"4.40 SPAN.badge green \"High 73\""
+]
+},
+"light #/sales/search?type=accounts&intent=High": {
+"prom": 5,
+"lowc": [
+"4.40 SPAN.badge green \"High 91\"",
+"4.40 SPAN.badge green \"High 73\"",
+"2.06 SPAN.av sq \"SF\"",
+"4.40 SPAN.badge green \"High 77\"",
+"1.72 SPAN.av sq \"PA\"",
+"4.40 SPAN.badge green \"High 87\""
+]
+},
+"light #/sales/lists": {
+"lowc": [
+"3.52 SPAN.av \"DB\"",
+"4.40 SPAN.badge dp-pill green \"Synced to CRM\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"RK\""
+]
+},
+"light #/sales/lists?tab=accounts": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\"",
+"4.40 SPAN.badge dp-pill green \"Synced to CRM\"",
+"3.08 SPAN.av sq \"BL\""
+]
+},
+"light #/sales/lead/u1": {
+"lowc": [
+"4.15 SPAN.badge \"Q1 Fintech Champions\"",
+"4.40 SPAN.badge dp-pill green \"Synced to CRM\"",
+"2.57 SPAN.av \"VS\"",
+"1.72 SPAN.av \"AB\"",
+"2.22 SPAN.av \"AS\"",
+"3.41 SPAN.av \"DK\""
+]
+},
+"light #/sales/lead/u5": {
+"lowc": [
+"2.22 SPAN.av \"AS\"",
+"1.72 SPAN.av \"GV\"",
+"3.41 SPAN.av \"DK\""
+]
+},
+"light #/sales/account/kestrel": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\"",
+"4.15 SPAN.badge \"Strategic Accounts FY27\"",
+"4.40 SPAN.badge dp-pill green \"Synced to CRM\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"KN\"",
+"2.22 SPAN.av \"SA\""
+]
+},
+"light #/sales/account/saffron": {
+"lowc": [
+"2.06 SPAN.av sq \"SF\"",
+"4.15 SPAN.badge dp-pill  \"Not in CRM\"",
+"4.40 SPAN.badge green \"High intent\"",
+"3.65 SPAN.av \"KJ\"",
+"2.57 SPAN.av \"VS\"",
+"3.52 SPAN.av \"TR\""
+]
+},
+"light #/sales/inbox": {
+"lowc": [
+"2.57 SPAN.av \"MA\"",
+"4.40 SPAN.badge dp-pill green \"Synced to CRM\""
+]
+},
+"light #/sales/inbox?t=th3": {
+"lowc": [
+"2.57 SPAN.av \"MA\"",
+"4.15 SPAN.badge dp-pill  \"Not in CRM\""
+]
+},
+"light #/ads": {
+"lowc": [
+"4.40 SPAN.badge dp-pill green \"Active\"",
+"4.15 SPAN.badge dp-pill  \"Draft\""
+]
+},
+"light #/ads?view=groups": {
+"lowc": [
+"4.40 SPAN.badge dp-pill green \"Active\""
+]
+},
+"light #/ads?metric=clk&sort=name&dir=asc": {
+"lowc": [
+"4.40 SPAN.badge dp-pill green \"Active\"",
+"4.15 SPAN.badge dp-pill  \"Draft\""
+]
+},
+"light #/ads/campaign/ca3": {
+"lowc": [
+"3.94 SPAN.badge dp-pill green \"Active\""
+]
+},
+"light #/ads/campaign/ca6": {
+"lowc": [
+"4.15 SPAN.badge dp-pill  \"Draft\""
+]
+},
+"light #/ads/new?step=1": {
+"lowc": [
+"4.15 SPAN.dp-wl \"Audience\"",
+"4.15 SPAN.dp-wl \"Ad Format\"",
+"4.15 SPAN.dp-wl \"Budget and Schedule\"",
+"4.15 SPAN.dp-wl \"Review\""
+]
+},
+"light #/ads/new?step=2": {
+"lowc": [
+"4.15 SPAN.dp-wl \"Ad Format\"",
+"4.15 SPAN.dp-wl \"Budget and Schedule\"",
+"4.15 SPAN.dp-wl \"Review\""
+]
+},
+"light #/ads/new?step=3": {
+"case": [
+"CarouselTwo to ten swipeable cards.",
+"VideoA video that plays in the feed.",
+"TextA short text ad in the right rail.",
+"MessageA message delivered to the inbox."
+],
+"lowc": [
+"4.15 SPAN.dp-wl \"Budget and Schedule\"",
+"4.15 SPAN.dp-wl \"Review\""
+]
+},
+"light #/ads/new?step=4": {
+"lowc": [
+"4.15 SPAN.dp-wl \"Review\""
+]
+},
+"light #/ads/forms": {
+"lowc": [
+"4.40 SPAN.badge dp-pill green \"Synced to CRM\""
+]
+},
+"light #/settings?s=security": {
+"lowc": [
+"4.40 SPAN.badge green \"This device\""
+]
+},
+"light #/settings?s=subscriptions": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.00 SPAN.premium-mark \"in\"",
+"4.40 SPAN.badge green \"Active\""
+]
+},
+"light #/admin": {
+"lowc": [
+"4.40 SPAN.badge dp-pill green \"Active\"",
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"1.72 SPAN.av \"AB\"",
+"3.41 SPAN.av \"VI\""
+]
+},
+"light #/admin?tab=audit": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"4.15 SPAN.badge \"Admin: member role\"",
+"3.52 SPAN.av \"DB\"",
+"4.15 SPAN.badge \"Recruiter: stage\"",
+"4.15 SPAN.badge \"Campaign Manager: campaig\"",
+"4.15 SPAN.badge \"Admin: seat\""
+]
+},
+"light #/admin?tab=audit&cat=recruiter": {
+"lowc": [
+"3.52 SPAN.av \"DB\"",
+"4.15 SPAN.badge \"Recruiter: stage\"",
+"2.84 SPAN.av \"AR\"",
+"4.15 SPAN.badge \"Recruiter: project create\""
+]
+},
+"light #/admin?tab=automation": {
+"lowc": [
+"4.40 SPAN.badge dp-pill green \"Succeeded\""
+]
+},
+"dark #/feed?sort=recent": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Sort by: Recent",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"NP\"",
+"1.72 SPAN.av \"AK\"",
+"2.57 SPAN.av hiring \"VS\""
+]
+},
+"dark #/feed?filter=companies": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Sort by: Top",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.57 SPAN.av sq \"KP\"",
+"2.84 SPAN.av sq \"VL\""
+]
+},
+"dark #/feed?compose=1": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Sort by: Top",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"2.06 SPAN.av \"NP\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.84 SPAN.av hiring \"IF\"",
+"2.22 SPAN.av \"AS\""
+]
+},
+"dark #/post/p0": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"IF\""
+]
+},
+"dark #/post/p4": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.22 SPAN.av \"MF\"",
+"2.22 SPAN.av \"RK\"",
+"2.22 SPAN.av \"AS\""
+]
+},
+"dark #/post/p_feat": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"1.72 SPAN.av \"ZS\"",
+"3.41 SPAN.av \"DK\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"dark #/saved": {
+"lowc": [
+"3.65 A.btn prominent \"Browse Your Feed\""
+]
+},
+"dark #/hashtag/ai": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.57 SPAN.av hiring \"VS\"",
+"2.84 SPAN.av \"SP\"",
+"2.06 SPAN.av \"PG\"",
+"4.41 SPAN.badge \"Following\""
+]
+},
+"dark #/hashtag/productmanagement?sort=recent": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"2.06 SPAN.av \"NP\"",
+"2.84 SPAN.av hiring \"IF\""
+]
+},
+"dark #/hashtag/nothinghere": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Follow\"",
+"3.65 BUTTON.btn prominent \"Create a Post\"",
+"4.41 SPAN.badge \"Following\""
+]
+},
+"dark #/in/me": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"4.41 SPAN.badge \"Creator\"",
+"3.65 SPAN.av sq \"NL\"",
+"3.65 BUTTON.btn prominent \"Open To\"",
+"2.84 SPAN.av sq \"VL\"",
+"3.08 SPAN.av \"KN\"",
+"1.72 SPAN.av \"AK\""
+]
+},
+"dark #/in/u3": {
+"lowc": [
+"1.72 SPAN.av \"AB\"",
+"4.41 SPAN.badge \"Creator\"",
+"3.52 SPAN.av \"DB\"",
+"1.72 SPAN.av \"AK\"",
+"3.08 SPAN.av sq \"BL\"",
+"2.57 SPAN.av sq \"NT\""
+]
+},
+"dark #/in/u30": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.06 SPAN.av sq \"SF\"",
+"3.52 SPAN.av sq \"AU\"",
+"3.65 BUTTON.btn prominent \"Accept Invitation\"",
+"3.08 SPAN.av \"HB\"",
+"2.06 SPAN.av \"NP\"",
+"2.57 SPAN.av hiring \"VS\""
+]
+},
+"dark #/in/u40": {
+"lowc": [
+"2.22 SPAN.av \"MF\"",
+"3.52 SPAN.av sq \"MS\"",
+"3.41 SPAN.av sq \"BP\"",
+"3.52 SPAN.av \"FS\"",
+"3.65 SPAN.av \"KJ\"",
+"2.84 SPAN.av \"AR\""
+]
+},
+"dark #/in/u5?tab=activity": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.22 SPAN.av \"AS\"",
+"1.72 SPAN.av \"GV\"",
+"3.65 BUTTON.btn prominent \"Message\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av \"IF\"",
+"2.06 SPAN.av \"YC\""
+]
+},
+"dark #/in/me?skills=all&rec=given": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"4.41 SPAN.badge \"Creator\"",
+"3.65 SPAN.av sq \"NL\"",
+"3.65 BUTTON.btn prominent \"Open To\"",
+"2.84 SPAN.av sq \"VL\"",
+"3.08 SPAN.av \"KN\"",
+"1.72 SPAN.av \"AK\""
+]
+},
+"dark #/in/me/activity": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"dark #/in/u0/activity?type=comments": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"IF\""
+]
+},
+"dark #/in/me/activity?type=reactions": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"dark #/me/profile-views": {
+"case": [
+"Your company"
+],
+"lowc": [
+"3.65 BUTTON.chip \"All\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"dark #/me/profile-views?range=7": {
+"case": [
+"Your company"
+],
+"lowc": [
+"3.65 BUTTON.chip \"All\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"dark #/me/profile-views?range=365": {
+"case": [
+"Your company"
+],
+"lowc": [
+"3.65 BUTTON.chip \"All\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"dark #/me/profile-views?f=recruiters": {
+"case": [
+"Your company"
+],
+"lowc": [
+"3.65 BUTTON.chip \"Recruiters\"",
+"2.57 SPAN.av hiring \"IT\"",
+"3.65 BUTTON.btn sm prominent \"Accept\""
+]
+},
+"dark #/mynetwork": {
+"lowc": [
+"2.06 SPAN.av \"YC\"",
+"2.57 SPAN.av \"NJ\"",
+"3.65 SPAN.av \"PM\"",
+"3.41 SPAN.av \"DK\"",
+"2.57 SPAN.av hiring \"IT\"",
+"3.65 SPAN.av \"OK\""
+]
+},
+"dark #/mynetwork/invitations": {
+"lowc": [
+"2.06 SPAN.av \"YC\"",
+"1.72 SPAN.av hiring \"ZS\""
+]
+},
+"dark #/mynetwork/connections": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\""
+]
+},
+"dark #/mynetwork/following": {
+"lowc": [
+"2.33 SPAN.count \"12\"",
+"3.65 BUTTON.chip \"All\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\"",
+"2.57 SPAN.av \"NJ\"",
+"2.22 SPAN.av \"SA\""
+]
+},
+"dark #/mynetwork/following?tab=followers": {
+"lowc": [
+"2.33 SPAN.count \"14\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\"",
+"2.06 SPAN.av \"NP\"",
+"2.84 SPAN.av \"SP\""
+]
+},
+"dark #/notifications": {
+"lowc": [
+"2.22 SPAN.av \"AS\"",
+"2.57 SPAN.av sq \"KP\"",
+"1.72 SPAN.av \"AK\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"IF\"",
+"2.84 SPAN.av \"AR\""
+]
+},
+"dark #/notifications?filter=jobs": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/notifications?filter=posts": {
+"lowc": [
+"2.06 SPAN.av \"PG\""
+]
+},
+"dark #/messaging": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"dark #/messaging/cv0": {
+"case": [
+"Sounds good",
+"Talk soon"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"dark #/messaging/cvg": {
+"case": [
+"Sounds good",
+"Talk soon"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"dark #/messaging/cv3": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"dark #/messaging/cvr1": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"dark #/messaging?f=unread": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"New Message\""
+]
+},
+"dark #/messaging?f=archived": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"New Message\""
+]
+},
+"dark #/messaging?view=requests": {
+"lowc": [
+"1.72 SPAN.av \"DP\"",
+"2.57 SPAN.av \"IT\"",
+"3.65 BUTTON.btn prominent \"New Message\""
+]
+},
+"dark #/messaging/nope": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\"",
+"2.06 SPAN.av \"PG\""
+]
+},
+"dark #/search?q=product": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.22 SPAN.av sq \"DE\""
+]
+},
+"dark #/search?q=product&type=people": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.22 SPAN.av \"RK\"",
+"2.84 SPAN.av hiring \"IF\""
+]
+},
+"dark #/search?q=product&type=people&deg=1": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"3.65 BUTTON.chip \"1st\"",
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.22 SPAN.av \"RK\""
+]
+},
+"dark #/search?q=product&type=posts": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"1.72 SPAN.av \"AB\"",
+"2.06 SPAN.av \"NP\"",
+"2.84 SPAN.av hiring \"IF\"",
+"2.57 SPAN.av otw \"LD\""
+]
+},
+"dark #/search?q=product&type=jobs": {
+"lowc": [
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.06 SPAN.av sq \"SF\"",
+"2.22 SPAN.av sq \"LH\"",
+"2.84 SPAN.av sq \"VL\""
+]
+},
+"dark #/jobs": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"2.84 SPAN.av sq \"VL\"",
+"2.22 SPAN.av sq \"LH\"",
+"2.06 SPAN.av sq \"SF\"",
+"3.65 SPAN.av sq \"NL\""
+]
+},
+"dark #/jobs/search": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"2.84 SPAN.av sq \"VL\"",
+"2.22 SPAN.av sq \"LH\"",
+"2.06 SPAN.av sq \"SF\"",
+"2.57 SPAN.av sq \"KP\"",
+"1.72 SPAN.av sq \"PA\""
+]
+},
+"dark #/jobs/search?keywords=Product%20Manager&location=Bengaluru%2C%20Karnataka": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"2.84 SPAN.av sq \"VL\"",
+"4.41 SPAN.badge \"On-site\"",
+"4.41 SPAN.badge \"Full-time\"",
+"4.41 SPAN.badge \"Mid-Senior level\"",
+"3.65 BUTTON.btn prominent \"Easy Apply\""
+]
+},
+"dark #/jobs/search?wp=Remote&easy=1": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"3.65 BUTTON.chip \"All Filters\"",
+"3.65 BUTTON.chip \"Remote\"",
+"3.65 BUTTON.chip \"Easy Apply\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.84 SPAN.av sq \"VL\""
+]
+},
+"dark #/jobs/search?keywords=zzqx": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\""
+]
+},
+"dark #/jobs/view/j0": {
+"lowc": [
+"3.65 SPAN.av sq \"NL\"",
+"4.41 SPAN.badge \"Hybrid\"",
+"4.41 SPAN.badge \"Full-time\"",
+"4.41 SPAN.badge \"Mid-Senior level\"",
+"3.65 BUTTON.btn prominent \"Easy Apply\"",
+"4.41 SPAN.badge \"Communication\""
+]
+},
+"dark #/jobs/view/jp1": {
+"lowc": [
+"3.65 SPAN.av sq \"NL\"",
+"4.41 SPAN.badge \"Hybrid\"",
+"4.41 SPAN.badge \"Full-time\"",
+"4.41 SPAN.badge \"Mid-Senior level\"",
+"3.65 A.btn prominent \"Manage Applicants\"",
+"2.84 SPAN.av \"AR\""
+]
+},
+"dark #/jobs/view/nope": {
+"lowc": [
+"3.65 A.btn prominent \"Browse Jobs\""
+]
+},
+"dark #/my-items/jobs": {
+"lowc": [
+"3.65 BUTTON.btn sm prominent \"Easy Apply\""
+]
+},
+"dark #/jobs/post": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/jobs/post?step=2": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/jobs/post?step=3": {
+"case": [
+"Years of experience",
+"Work authorisation",
+"Onsite work",
+"Notice period",
+"Custom question"
+],
+"lowc": [
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/jobs/post?step=4": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/jobs/post?step=5": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Post Job\""
+]
+},
+"dark #/jobs/manage/jp1": {
+"lowc": [
+"4.41 SPAN.bm-mp lo \"28% skills match\"",
+"1.72 SPAN.av hiring \"ZS\"",
+"4.41 SPAN.bm-mp lo \"36% skills match\"",
+"2.57 SPAN.av \"NJ\"",
+"2.22 SPAN.av \"SA\"",
+"2.06 SPAN.av hiring \"TS\""
+]
+},
+"dark #/jobs/manage/jp1?rating=good": {
+"lowc": [
+"4.41 SPAN.bm-mp lo \"28% skills match\"",
+"4.41 SPAN.bm-mp lo \"36% skills match\""
+]
+},
+"dark #/premium": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Yearly, save 25%"
+],
+"lowc": [
+"2.84 SPAN.av sq \"VL\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"dark #/premium?bill=m": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Yearly, save 25%"
+],
+"lowc": [
+"2.84 SPAN.av sq \"VL\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"dark #/company/northwind": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/company/northwind?tab=about": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"4.41 SPAN.badge \"Primary\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\""
+]
+},
+"dark #/company/northwind?tab=posts": {
+"case": [
+"Start a post as Northwind Labs",
+"Bottom-up bets",
+"Mix of both",
+"We do not"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/company/northwind?tab=jobs": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/company/northwind?tab=people": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av \"IF\"",
+"2.22 SPAN.av \"MF\"",
+"3.08 SPAN.av \"KN\""
+]
+},
+"dark #/company/northwind?tab=people&q=zzz": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/company/northwind?tab=life": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/company/northwind?tab=insights": {
+"grad": [
+"SPAN.premium-mark"
+],
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"DK\"",
+"2.84 SPAN.av sq \"VL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/company/kestrel": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"KN\"",
+"2.22 SPAN.av sq \"LH\""
+]
+},
+"dark #/company/peak?tab=jobs": {
+"lowc": [
+"1.72 SPAN.av sq \"PA\"",
+"2.06 SPAN.av \"NP\"",
+"3.08 SPAN.av \"JM\"",
+"3.65 BUTTON.btn prominent  \"Follow\"",
+"2.84 SPAN.av sq \"VL\"",
+"2.57 SPAN.av sq \"KP\""
+]
+},
+"dark #/company/nope": {
+"lowc": [
+"3.65 A.btn prominent \"Go to Feed\""
+]
+},
+"dark #/company/northwind/admin": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Post as Page\"",
+"3.35 SPAN.sr \"#0A84FF\"",
+"2.36 SPAN.sr \"#30B0C7\"",
+"2.04 SPAN.sr \"#34C759\"",
+"1.89 SPAN.sr \"#FF9F0A\"",
+"2.61 SPAN.sr \"#FF6482\""
+]
+},
+"dark #/company/northwind/admin?tab=admins": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Post as Page\"",
+"3.65 BUTTON.btn prominent \"Add Admin\"",
+"2.84 SPAN.av \"AR\""
+]
+},
+"dark #/company/northwind/admin?tab=analytics": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Post as Page\""
+]
+},
+"dark #/company/northwind/admin?tab=analytics&a=followers": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Post as Page\""
+]
+},
+"dark #/company/northwind/admin?tab=analytics&a=updates": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Post as Page\""
+]
+},
+"dark #/company/northwind/admin?tab=followers": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Post as Page\"",
+"3.65 BUTTON.btn prominent \"Invite Connections\"",
+"3.52 SPAN.av \"RB\"",
+"3.41 SPAN.av \"KB\"",
+"2.84 SPAN.av \"IF\"",
+"3.41 SPAN.av \"NT\""
+]
+},
+"dark #/company/kestrel/admin": {
+"lowc": [
+"3.65 A.btn prominent \"View Page\""
+]
+},
+"dark #/pages": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create a Page\"",
+"2.84 SPAN.av sq \"VL\""
+]
+},
+"dark #/groups": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Group\"",
+"4.41 SPAN.badge \"Public\"",
+"4.41 SPAN.badge \"Private\"",
+"2.22 SPAN.av sq \"DE\""
+]
+},
+"dark #/groups?tab=discover": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Group\"",
+"2.84 SPAN.av sq \"WI\"",
+"4.41 SPAN.badge \"Public\"",
+"2.57 SPAN.av sq \"FB\"",
+"4.41 SPAN.badge \"Private\"",
+"2.06 SPAN.av sq \"SF\""
+]
+},
+"dark #/groups/g1": {
+"grad": [
+"SPAN.premium-mark"
+],
+"case": [
+"Start a post in this group"
+],
+"lowc": [
+"4.41 SPAN.badge \"Public\"",
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"SP\"",
+"3.08 SPAN.av \"HB\"",
+"3.65 BUTTON.btn prominent \"Start a Post\"",
+"2.57 SPAN.av \"MA\""
+]
+},
+"dark #/groups/g1?tab=about": {
+"lowc": [
+"4.41 SPAN.badge \"Public\"",
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"SP\"",
+"3.08 SPAN.av \"HB\"",
+"3.65 BUTTON.btn prominent \"Start a Post\""
+]
+},
+"dark #/groups/g1?tab=members": {
+"lowc": [
+"4.41 SPAN.badge \"Public\"",
+"2.84 SPAN.av \"AR\"",
+"2.84 SPAN.av \"SP\"",
+"3.08 SPAN.av \"HB\"",
+"3.65 BUTTON.btn prominent \"Start a Post\"",
+"2.22 SPAN.av \"RK\""
+]
+},
+"dark #/groups/g2?tab=manage": {
+"lowc": [
+"4.41 SPAN.badge \"Private\"",
+"2.06 SPAN.av \"MM\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av \"NJ\"",
+"3.65 BUTTON.btn prominent \"Start a Post\"",
+"2.57 SPAN.av \"MA\""
+]
+},
+"dark #/groups/g2?tab=manage&v=posts": {
+"lowc": [
+"4.41 SPAN.badge \"Private\"",
+"2.06 SPAN.av \"MM\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av \"NJ\"",
+"3.65 BUTTON.btn prominent \"Start a Post\""
+]
+},
+"dark #/groups/g2?tab=manage&v=settings": {
+"lowc": [
+"4.41 SPAN.badge \"Private\"",
+"2.06 SPAN.av \"MM\"",
+"2.84 SPAN.av \"SP\"",
+"2.57 SPAN.av \"NJ\"",
+"3.65 BUTTON.btn prominent \"Start a Post\""
+]
+},
+"dark #/groups/g4": {
+"lowc": [
+"2.57 SPAN.av sq \"FB\"",
+"4.41 SPAN.badge \"Private\"",
+"3.52 SPAN.av \"DB\""
+]
+},
+"dark #/events": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Event\"",
+"3.41 SPAN.av \"KB\"",
+"2.84 SPAN.av \"IF\"",
+"3.08 SPAN.av \"RS\"",
+"1.72 SPAN.av \"AK\"",
+"3.65 SPAN.av \"OK\""
+]
+},
+"dark #/events?tab=mine": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Event\"",
+"3.41 SPAN.av \"KB\"",
+"2.84 SPAN.av \"IF\"",
+"3.08 SPAN.av \"RS\"",
+"1.72 SPAN.av \"DP\"",
+"2.57 SPAN.av \"VS\""
+]
+},
+"dark #/events?tab=past": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Event\"",
+"3.52 SPAN.av \"TR\"",
+"2.06 SPAN.av \"MM\"",
+"3.41 SPAN.av \"RB\"",
+"2.57 SPAN.av \"NJ\"",
+"3.65 SPAN.av \"DR\""
+]
+},
+"dark #/events/e1": {
+"lowc": [
+"4.41 SPAN.badge \"In person\"",
+"2.57 SPAN.av \"MA\""
+]
+},
+"dark #/events/e2": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Attend\"",
+"2.57 SPAN.av \"NJ\"",
+"1.72 SPAN.av \"AB\""
+]
+},
+"dark #/events/e1?tab=attendees": {
+"lowc": [
+"4.41 SPAN.badge \"In person\"",
+"1.72 SPAN.av \"DP\"",
+"2.57 SPAN.av hiring \"VS\"",
+"2.06 SPAN.av \"PG\"",
+"2.57 SPAN.av otw \"LD\""
+]
+},
+"dark #/events/e7": {
+"lowc": [
+"4.41 SPAN.badge \"Ended\""
+]
+},
+"dark #/newsletters": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Newsletter\""
+]
+},
+"dark #/newsletters?tab=discover": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Newsletter\"",
+"2.57 SPAN.av sq \"TP\"",
+"2.84 SPAN.av sq \"LA\""
+]
+},
+"dark #/newsletters?tab=mine": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Newsletter\""
+]
+},
+"dark #/newsletter/nl2": {
+"lowc": [
+"3.65 SPAN.av sq \"NL\""
+]
+},
+"dark #/article/ar1": {
+"lowc": [
+"3.65 BUTTON.btn prominent sm \"Post Comment\""
+]
+},
+"dark #/article/new?nl=nl1": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Publish\""
+]
+},
+"dark #/learning?level=Advanced&dur=short": {
+"lowc": [
+"3.65 A.btn prominent \"Clear Filters\""
+]
+},
+"dark #/learning/paths": {
+"lowc": [
+"3.65 A.btn prominent \"Start Path\""
+]
+},
+"dark #/learning/course/cr2?panel=notes": {
+"lowc": [
+"3.65 BUTTON.btn prominent sm \"Save Note\""
+]
+},
+"dark #/recruiter": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Project\"",
+"3.08 SPAN.av \"JM\"",
+"3.65 SPAN.av \"DR\"",
+"1.72 SPAN.av \"AB\"",
+"3.08 SPAN.av \"AP\""
+]
+},
+"dark #/recruiter/project/rp1": {
+"lowc": [
+"1.72 SPAN.av \"AB\"",
+"3.65 SPAN.av \"DR\"",
+"3.52 SPAN.av \"DB\"",
+"2.06 SPAN.av \"YC\"",
+"3.65 SPAN.av \"OK\"",
+"4.41 SPAN.badge \"Silver Medallist\""
+]
+},
+"dark #/recruiter/project/rp1?view=list": {
+"lowc": [
+"3.65 SPAN.av \"VK\"",
+"3.08 SPAN.av \"HB\"",
+"1.72 SPAN.av \"AB\"",
+"2.06 SPAN.av \"MM\"",
+"1.72 SPAN.av \"GV\"",
+"3.41 SPAN.av \"VI\""
+]
+},
+"dark #/recruiter/project/rp2": {
+"lowc": [
+"3.41 SPAN.av \"NT\"",
+"4.41 SPAN.badge \"Notice 90 Days\"",
+"3.08 SPAN.av \"HB\"",
+"2.84 SPAN.av \"IF\"",
+"3.52 SPAN.av \"FS\"",
+"3.52 SPAN.av \"TR\""
+]
+},
+"dark #/recruiter/project/rp3": {
+"lowc": [
+"3.08 SPAN.av \"JM\"",
+"2.06 SPAN.av \"PG\"",
+"3.41 SPAN.av \"NT\"",
+"4.41 SPAN.badge \"Ex-Founder\"",
+"4.41 SPAN.badge \"Notice 90 Days\"",
+"3.41 SPAN.av \"RB\""
+]
+},
+"dark #/recruiter/search": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"3.65 BUTTON.chip \"All\"",
+"3.65 SPAN.num \"48\"",
+"2.84 SPAN.av \"AR\"",
+"4.41 SPAN.badge  \"Machine Learning\"",
+"4.41 SPAN.badge  \"Python\""
+]
+},
+"dark #/recruiter/search?q=%22product%20manager%22%20OR%20Figma&loc=Bengaluru": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"3.65 BUTTON.chip \"All\"",
+"4.41 SPAN.badge  \"B2B Sales\"",
+"4.41 SPAN.badge  \"A/B Testing\"",
+"4.41 SPAN.badge  \"Stakeholder Management\"",
+"4.41 SPAN.badge  \"Agile\""
+]
+},
+"dark #/recruiter/search?project=rp1&spot=otw": {
+"prom": 6,
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"3.65 BUTTON.chip \"Open to Work\"",
+"4.41 SPAN.badge  \"B2B Sales\"",
+"4.41 SPAN.badge  \"A/B Testing\"",
+"4.41 SPAN.badge  \"Stakeholder Management\"",
+"4.41 SPAN.badge  \"Agile\""
+]
+},
+"dark #/recruiter/search?q=zzzzqqq": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Search\"",
+"3.65 BUTTON.chip \"All\""
+]
+},
+"dark #/recruiter/assistant": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Find Candidates\""
+]
+},
+"dark #/recruiter/inbox": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Sequence\""
+]
+},
+"dark #/recruiter/inbox?tab=templates": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Save Template\""
+]
+},
+"dark #/recruiter/inbox?tab=sent": {
+"lowc": [
+"2.33 SPAN.count \"21\"",
+"3.41 SPAN.av \"NT\"",
+"4.41 SPAN.badge dp-pill  \"Awaiting Reply\"",
+"3.08 SPAN.av \"JM\"",
+"3.65 SPAN.av \"DR\"",
+"1.72 SPAN.av \"AB\""
+]
+},
+"dark #/sales": {
+"lowc": [
+"3.65 A.btn prominent \"Find Leads\"",
+"2.57 SPAN.av \"MA\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\"",
+"3.65 SPAN.av sq \"NL\"",
+"1.72 SPAN.av sq \"PA\""
+]
+},
+"dark #/sales?f=accounts": {
+"lowc": [
+"3.65 A.btn prominent \"Find Leads\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\"",
+"3.65 SPAN.av sq \"NL\"",
+"1.72 SPAN.av sq \"PA\"",
+"2.06 SPAN.av sq \"SF\""
+]
+},
+"dark #/sales/search?type=leads": {
+"prom": 18,
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"4.41 SPAN.badge \"Posted recently\"",
+"3.65 BUTTON.btn sm prominent \"Save\"",
+"1.72 SPAN.av \"AB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"AS\""
+]
+},
+"dark #/sales/search?type=leads&sen=Director,CXO&teamlink=1": {
+"prom": 3,
+"lowc": [
+"1.72 SPAN.av \"ZS\"",
+"3.65 BUTTON.btn sm prominent \"Save\"",
+"2.84 SPAN.av \"IG\"",
+"2.06 SPAN.av \"MM\"",
+"4.41 SPAN.badge \"Posted recently\""
+]
+},
+"dark #/sales/search?type=accounts": {
+"prom": 6,
+"lowc": [
+"3.65 BUTTON.btn sm prominent \"Save\"",
+"2.57 SPAN.av sq \"KP\"",
+"2.22 SPAN.av sq \"LH\"",
+"4.41 SPAN.badge  \"Low 23\"",
+"4.41 SPAN.badge  \"Low 32\"",
+"2.06 SPAN.av sq \"SF\""
+]
+},
+"dark #/sales/search?type=accounts&intent=High": {
+"prom": 5,
+"lowc": [
+"3.65 BUTTON.btn sm prominent \"Save\"",
+"2.06 SPAN.av sq \"SF\"",
+"1.72 SPAN.av sq \"PA\""
+]
+},
+"dark #/sales/lists": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create List\"",
+"3.52 SPAN.av \"DB\"",
+"2.57 SPAN.av \"MA\"",
+"2.22 SPAN.av \"RK\""
+]
+},
+"dark #/sales/lists?tab=accounts": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create List\"",
+"2.57 SPAN.av sq \"KP\"",
+"3.08 SPAN.av sq \"BL\""
+]
+},
+"dark #/sales/lead/u1": {
+"lowc": [
+"4.41 SPAN.badge \"Q1 Fintech Champions\"",
+"2.57 SPAN.av \"VS\"",
+"1.72 SPAN.av \"AB\"",
+"2.22 SPAN.av \"AS\"",
+"3.41 SPAN.av \"DK\"",
+"2.57 SPAN.av \"LD\""
+]
+},
+"dark #/sales/lead/u5": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Save\"",
+"2.22 SPAN.av \"AS\"",
+"1.72 SPAN.av \"GV\"",
+"3.41 SPAN.av \"DK\""
+]
+},
+"dark #/sales/account/kestrel": {
+"lowc": [
+"2.57 SPAN.av sq \"KP\"",
+"4.41 SPAN.badge \"Strategic Accounts FY27\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"KN\"",
+"2.22 SPAN.av \"SA\""
+]
+},
+"dark #/sales/account/saffron": {
+"lowc": [
+"2.06 SPAN.av sq \"SF\"",
+"3.65 BUTTON.btn prominent \"Save Account\"",
+"4.41 SPAN.badge dp-pill  \"Not in CRM\"",
+"3.65 SPAN.av \"KJ\"",
+"2.57 SPAN.av \"VS\"",
+"3.52 SPAN.av \"TR\""
+]
+},
+"dark #/sales/inbox": {
+"lowc": [
+"2.57 SPAN.av \"MA\"",
+"3.65 DIV.small \"Hi, congratulations on th\"",
+"3.65 BUTTON.btn prominent \"Send\""
+]
+},
+"dark #/sales/inbox?t=th3": {
+"lowc": [
+"2.57 SPAN.av \"MA\"",
+"4.41 SPAN.badge dp-pill  \"Not in CRM\"",
+"3.65 BUTTON.btn prominent \"Send\""
+]
+},
+"dark #/ads": {
+"lowc": [
+"3.65 A.btn prominent \"Create Campaign\"",
+"4.41 SPAN.badge dp-pill  \"Draft\""
+]
+},
+"dark #/ads?view=groups": {
+"lowc": [
+"3.65 A.btn prominent \"Create Campaign\""
+]
+},
+"dark #/ads?metric=clk&sort=name&dir=asc": {
+"lowc": [
+"3.65 A.btn prominent \"Create Campaign\"",
+"4.41 SPAN.badge dp-pill  \"Draft\""
+]
+},
+"dark #/ads?status=draft&group=cg1": {
+"lowc": [
+"3.65 A.btn prominent \"Create Campaign\""
+]
+},
+"dark #/ads/campaign/ca6": {
+"lowc": [
+"4.41 SPAN.badge dp-pill  \"Draft\"",
+"3.65 BUTTON.btn prominent \"Launch Campaign\""
+]
+},
+"dark #/ads/new?step=1": {
+"lowc": [
+"3.65 SPAN.dp-wl \"Objective\"",
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/ads/new?step=2": {
+"lowc": [
+"3.65 SPAN.dp-wl \"Audience\"",
+"3.65 BUTTON.chip \"India\"",
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/ads/new?step=3": {
+"case": [
+"CarouselTwo to ten swipeable cards.",
+"VideoA video that plays in the feed.",
+"TextA short text ad in the right rail.",
+"MessageA message delivered to the inbox."
+],
+"lowc": [
+"3.65 SPAN.dp-wl \"Ad Format\"",
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/ads/new?step=4": {
+"lowc": [
+"3.65 SPAN.dp-wl \"Budget and Schedule\"",
+"3.65 BUTTON.btn prominent \"Next\""
+]
+},
+"dark #/ads/new?step=5": {
+"lowc": [
+"3.65 SPAN.dp-wl \"Review\"",
+"3.65 BUTTON.btn prominent \"Launch Campaign\""
+]
+},
+"dark #/ads/forms": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Form\""
+]
+},
+"dark #/ads/forms?f=lf2": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Form\""
+]
+},
+"dark #/settings?s=privacy": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Request Archive\""
+]
+},
+"dark #/settings?s=subscriptions": {
+"grad": [
+"SPAN.premium-mark"
+]
+},
+"dark #/admin": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Invite Members\"",
+"2.84 SPAN.av \"AR\"",
+"3.52 SPAN.av \"DB\"",
+"3.08 SPAN.av \"RS\"",
+"1.72 SPAN.av \"AB\"",
+"3.41 SPAN.av \"VI\""
+]
+},
+"dark #/admin?tab=roles": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Role\""
+]
+},
+"dark #/admin?tab=audit": {
+"lowc": [
+"2.84 SPAN.av \"AR\"",
+"4.41 SPAN.badge \"Admin: member role\"",
+"3.52 SPAN.av \"DB\"",
+"4.41 SPAN.badge \"Recruiter: stage\"",
+"4.41 SPAN.badge \"Campaign Manager: campaig\"",
+"4.41 SPAN.badge \"Admin: seat\""
+]
+},
+"dark #/admin?tab=audit&cat=recruiter": {
+"lowc": [
+"3.52 SPAN.av \"DB\"",
+"4.41 SPAN.badge \"Recruiter: stage\"",
+"2.84 SPAN.av \"AR\"",
+"4.41 SPAN.badge \"Recruiter: project create\""
+]
+},
+"dark #/admin?tab=automation": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Create Rule\""
+]
+},
+"dark #/admin?tab=export": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Export Data\""
+]
+},
+"dark #/admin?tab=members&mq=zzzz": {
+"lowc": [
+"3.65 BUTTON.btn prominent \"Invite Members\""
+]
+}
+}
