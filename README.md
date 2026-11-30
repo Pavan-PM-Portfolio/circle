@@ -4,7 +4,13 @@ A professional network with LinkedIn top-tier parity (Premium, Recruiter with Hi
 
 ## Live
 
-https://pavan-pm-portfolio.github.io/circle/ (GitHub Pages, main branch, root). `./build.sh` writes `dist/index.html` and copies it to `index.html`, which Pages serves.
+https://pavan-pm-portfolio.github.io/circle/ (GitHub Pages, served from the `gh-pages` branch). `./build.sh` writes `dist/index.html` and copies it to `index.html`.
+
+Deploy an update:
+
+```bash
+./build.sh && git add -A && git commit -m "Update Circle" && git push origin main main:gh-pages
+```
 
 ## Run locally
 
